@@ -1,4 +1,4 @@
-# Hi, I'm Dishita Sree 👋
+# Hi, I'm Kuruva Dishita Sree 👋
 
 🎓 B.Tech Computer Science Engineering Student
 
